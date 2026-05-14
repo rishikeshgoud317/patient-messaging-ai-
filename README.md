@@ -85,9 +85,4 @@ pytest
 
 This is a portfolio prototype and does not provide medical advice. It does not diagnose conditions, make treatment recommendations, or replace clinical judgment. Urgent language is handled with simple keyword guardrails and should be reviewed before use in any real care setting.
 
-## Resume Bullets
 
-- Built a healthcare-aligned AI messaging assistant that classifies patient messages into 6 intents and generates structured support responses.
-- Designed FastAPI endpoints for message submission, conversation history, response generation, and escalation handling.
-- Implemented safety guardrails for urgent symptoms and diagnosis-seeking requests.
-- Added SQLite persistence and pytest coverage for guardrails, API behavior, and message history.
